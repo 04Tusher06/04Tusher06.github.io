@@ -51,7 +51,7 @@ button{font:600 1rem var(--bf);background:var(--accent);color:var(--on);border:0
 </main>
 <script>
 // Add your links between the quotes.
-const LINKS=[["Bdjobs profile",""],["LinkedIn",""],["Video CV",""],["GitHub","https://github.com/04Tusher06"],["Facebook","https://www.facebook.com/Tusher04"],["Instagram","https://www.instagram.com/04tusher6"],["CV download (Google Drive)","https://drive.google.com/file/d/17Q54rYMriUhoZPJrIX_SD_VG3_Dl9SvU/view?usp=drive_link"]];
+const LINKS=[["Bdjobs profile",""],["LinkedIn",""],["Video CV",""],["GitHub","https://github.com/04Tusher06"],["Facebook","https://www.facebook.com/Tusher04"],["Instagram","https://www.instagram.com/04tusher6"],["CV download (Google Drive)","https://drive.google.com/file/d/1JJsAbBYwGEDkRFBFtt0ir2_8eVVnM1ql/view?usp=sharing"]];
 const box=document.getElementById('links');
 for(const [name,url] of LINKS){if(!url)continue;const d=document.createElement('div');d.className='card';const h=document.createElement('h3');h.textContent=name;d.append(h);
 const x=document.createElement(url?'a':'p');x.textContent=url?'Open link':'Link to be added';if(url){x.href=url;x.target='_blank';x.rel='noopener'}else x.className='place';d.append(x);box.append(d)}
